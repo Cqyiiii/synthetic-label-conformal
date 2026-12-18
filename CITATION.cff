@@ -27,7 +27,6 @@ preferred-citation:
       given-names: Qianyi
     - family-names: Li
       given-names: Bo
-  conference:
-    name: "International Conference on Learning Representations (ICLR)"
+  collection-title: "International Conference on Learning Representations (ICLR)"
   year: 2027
   url: "https://arxiv.org/abs/2609.33482"
