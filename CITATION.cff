@@ -19,3 +19,15 @@ keywords:
   - synthetic labels
   - prediction-powered learning
   - conditional coverage
+preferred-citation:
+  type: conference-paper
+  title: "How Synthetic Labels Improve Conformal Prediction: A Perspective on Conditional Coverage"
+  authors:
+    - family-names: Chen
+      given-names: Qianyi
+    - family-names: Li
+      given-names: Bo
+  conference:
+    name: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  url: "https://arxiv.org/abs/2609.33482"

@@ -10,6 +10,11 @@
 </p>
 
 <p>
+  <strong>Accepted at ICLR 2027</strong> &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2609.33482">arXiv:2609.33482</a>
+</p>
+
+<p>
   <a href="requirements.txt"><img src="docs/assets/badge-python.svg" alt="Python 3.11"></a>
   <a href="LICENSE"><img src="docs/assets/badge-license.svg" alt="Code license: MIT"></a>
   <a href="https://github.com/Cqyiiii/synthetic-label-conformal/tree/v1.0.0"><img src="docs/assets/badge-release.svg" alt="Release v1.0.0"></a>
@@ -240,18 +245,19 @@ Interpretation must account for overlapping random splits, unadjusted paired int
 
 ## Citation
 
-If you use this work, please cite the paper and the original dataset sources. Until a permanent paper identifier is available:
+If you use this work, please cite our ICLR 2027 paper and the [original dataset sources](docs/DATA.md).
 
 ```bibtex
-@misc{chen2026syntheticconformal,
+@inproceedings{chen2027syntheticconformal,
   title = {How Synthetic Labels Improve Conformal Prediction: A Perspective on Conditional Coverage},
   author = {Chen, Qianyi and Li, Bo},
-  year = {2026},
-  url = {https://github.com/Cqyiiii/synthetic-label-conformal}
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2027},
+  url = {https://arxiv.org/abs/2609.33482}
 }
 ```
 
-Machine-readable software citation metadata is available in [CITATION.cff](CITATION.cff).
+[CITATION.cff](CITATION.cff) includes citation metadata for both the paper and the software.
 
 ## License
 
